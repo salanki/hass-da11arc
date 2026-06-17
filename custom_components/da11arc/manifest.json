@@ -1,0 +1,12 @@
+{
+  "domain": "da11arc",
+  "name": "Blustream DA11ARC",
+  "codeowners": ["@salanki"],
+  "config_flow": true,
+  "documentation": "https://github.com/salanki/hass-da11arc",
+  "integration_type": "device",
+  "iot_class": "local_polling",
+  "issue_tracker": "https://github.com/salanki/hass-da11arc/issues",
+  "requirements": [],
+  "version": "0.1.0"
+}

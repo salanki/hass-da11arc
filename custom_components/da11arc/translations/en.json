@@ -1,0 +1,40 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "description": "Enter the IP address (or hostname) of the Blustream DA11ARC. Use the raw TCP control port 8000 (recommended); the Telnet port 23 also works.",
+        "data": {
+          "host": "Host",
+          "port": "Port"
+        }
+      },
+      "reconfigure": {
+        "description": "Update the IP address or port for this DA11ARC. The MAC address must match the originally configured device.",
+        "data": {
+          "host": "Host",
+          "port": "Port"
+        }
+      }
+    },
+    "error": {
+      "cannot_connect": "Could not reach the DA11ARC or it returned no status"
+    },
+    "abort": {
+      "already_configured": "This DA11ARC is already configured",
+      "wrong_device": "That host is a different DA11ARC (MAC address mismatch)",
+      "reconfigure_successful": "DA11ARC connection updated"
+    }
+  },
+  "entity": {
+    "number": {
+      "volume": { "name": "Volume" }
+    },
+    "switch": {
+      "mute": { "name": "Mute" }
+    },
+    "sensor": {
+      "temperature": { "name": "Temperature" },
+      "uptime": { "name": "Uptime" }
+    }
+  }
+}
